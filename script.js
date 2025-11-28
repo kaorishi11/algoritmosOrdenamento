@@ -1,4 +1,4 @@
-// Função para ler os números digitados (com validação)
+// Função para ler os números digitados
 function pegarNumeros() {
     let input = document.getElementById("numeros").value;
     let valores = input.split(",").map(n => n.trim());
@@ -14,7 +14,7 @@ function pegarNumeros() {
     return valores.map(n => Number(n));
 }
 
-// Função para mostrar resultado (QUE ESTAVA FALTANDO)
+// Função para mostrar resultado
 function mostrarResultado(texto) {
     document.getElementById("resultado").innerHTML = texto;
 }
@@ -118,4 +118,5 @@ document.getElementById("mergeSortBtn").addEventListener("click", () => {
     if (nums !== null) {
         mostrarResultado("Merge Sort: " + mergeSort(nums).join(", "));
     }
+
 });
